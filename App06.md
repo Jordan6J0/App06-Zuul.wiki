@@ -59,4 +59,4 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
-[Text file] (https://github.com/Jordan6J0/App06-Zuul/blob/main/App%20imp.txt)
+[Text file](https://github.com/Jordan6J0/App06-Zuul/blob/main/App%20imp.txt)
