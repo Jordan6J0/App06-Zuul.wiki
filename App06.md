@@ -60,3 +60,6 @@ These walkthroughs should include*
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
 [Text file](https://github.com/Jordan6J0/App06-Zuul/blob/main/App%20imp.txt)
+
+## Testing
+[Early build test 1](https://github.com/Jordan6J0/App06-Zuul/blob/main/Test/Test%201.pdf)
